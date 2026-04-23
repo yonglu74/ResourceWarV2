@@ -1,0 +1,27 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Visual Studio / Rider
+.idea/
+.vs/
+*.sln
+*.suo
+*.user
+*.csproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup folders
+*_Backup/
+*.backup
+*_backup/
+Scripts_Backup/
